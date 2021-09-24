@@ -3,5 +3,5 @@
 This project is done by a team of 4 people: [William Atwood](https://github.com/Awesomehood), [Suzannah (Tao) Zimmerman](https://github.com/BitterCandies), [Colton Hulce](https://github.com/ColtonHulce), and [Louis Najdek](https://github.com/LouisNajdek) 
 
  
-* [Topic Info](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki/Temp-Description)
+* [Topic Info](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki/Topic-Info)
 * [Weekly Updates](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki/Weekly-Updates)
