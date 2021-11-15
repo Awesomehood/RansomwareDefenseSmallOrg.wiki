@@ -3,3 +3,6 @@ The team met with Joe yesterday morning and we went over the first steps after w
 
 ## Friday, November 5th
 Will - Restarted our weekly updates. Nothing else, recovering from illness. 
+
+## Friday, November 12th
+Will - Did more research into our topic, nothing more than that.  
