@@ -6,3 +6,9 @@ Will - Restarted our weekly updates. Nothing else, recovering from illness.
 
 ## Friday, November 12th
 Will - Did more research into our topic, nothing more than that.  
+
+## Friday, November 24th
+Discussed utilizing the Capstone project at the Leahy Center's upcoming quarterly training with a client at the IT Engineer meeting on Monday. 
+
+## Friday, December 3rd
+We worked on revising our design paper for Betsy, fleshing it out with some more information. 
