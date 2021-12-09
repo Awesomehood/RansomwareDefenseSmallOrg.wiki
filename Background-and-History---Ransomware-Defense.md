@@ -39,16 +39,19 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * History
 * Sources
 ### Decryption programs
-* Description
+* Description 
 * Background
 * History
 * Sources
+> * [Fabian Wosar](https://www.bbc.co.uk/news/resources/idt-sh/hated_and_hunted_the_computer_virus_malware_ransomware_cracker)
 ### The first major ransomware cases
 * Description
+>  * Ransomware started off slowly after it's first inception, and then became much more popular in the late 2000's and 2010's when bitcoin was conceived and gained popularity. 
 * Background
 * History
+> * The first major ransomware case was in the year 1989, when biologist Joseph L. Popp created ransomware that was distributed through diskettes. It locked file names, and had a ransom-note demanding that victims send $189 to a PO box located in Panama should they want their data back. This ransomware was not a serious threat, and tools were created very quickly to decrypt the files. The spread of Ransomware evolved in 2006, where GPcode (among others) appeared through email. The email had a malicious attachment that installed ransomware which utilized a RSA asymmetric encryption, making it much more difficult to crack than symmetrically encrypted ransomware. In 2008, bitcoin emerged which lead to a better system for malicious actors to receive payment for their ransoms. 
 * Sources
 ## Current State of Ransomware Defense
-Ransomware currently is the biggest threat it's ever been. Global costs of Ransomware attacks are estimated to be as high as $20 billion USD by the end of the 2021. As such, Ransomware defense has had to become a relevant thought for organizations of all sizes. The FBI currently recommends against businesses paying Ransoms to their attackers, meaning that defense and mitigation is the viable way to address ransomware currently. Consistent backups and incident response planning are becoming more common for organizations to have an understanding of.  
+> Ransomware currently is the biggest threat it's ever been. Global costs of Ransomware attacks are estimated to be as high as $20 billion USD by the end of the 2021. As such, Ransomware defense has had to become a relevant thought for organizations of all sizes. The FBI currently recommends against businesses paying Ransoms to their attackers, meaning that defense and mitigation is the viable way to address ransomware currently. Consistent backups and incident response planning are becoming more common for organizations to have an understanding of.  
 * Sources
   * [Ransomware Costs](https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-20-billion-usd-by-2021/)
