@@ -8,19 +8,31 @@ Include sourcing
 
 ## Major Topics within Ransomware Defense
 `What existing technology does your project rely on and who is currently doing similar work?`
+
+One example of a company doing similar work is Dell Technologies. They offer a Cyber Resiliency Assessment to help the user "understand where their cyber risks and vulnerabilities are and receive actionable recommendations". They offer products such as Dell SafeData and Dell SafeGuard (powered by VMware Carbon Black). They offer Managed Detection and Response (powered by Secureworks Taegis XDR). They also offer a recovery solution called Dell EMC PowerProtect Cyber Recovery Solution. [Source](https://www.delltechnologies.com/en-us/data-protection/cyber-resiliency-assessment.htm?gacd=9650523-1033-5761040-266691960-0&dgc=st&gclid=CjwKCAiA78aNBhAlEiwA7B76p94y3l594X5gRoxnq-vtEbtpNBXaXO4Lu2UyQ55AeBmE_Oof27qxUxoCEJcQAvD_BwE&gclsrc=aw.ds&nclid=o6WLcWtanoSVPEIRlY50KT6JG7_A2ZvM3YYHrTmFc0AaG0sjhLtMCJxalZoM8ROG).
 ### Programs detecting suspicious links/attachments/emails
 * Description
 
-> * Bitdefender is an antivirus software, with a big emphasis on ransomware. Their ransomware defense is able to monitor emails, block network threats, and (according to them) even get your files back after being affected by ransomware. It is one of many in the sea of options available for antiviruses, but it seems to have the most robust ransomware detection, as it offers one of the widest range of tools regarding ransomware detection and prevention.
+> * Anti-Malware/Anti-Ransomware/Anti-Virus programs work to detect malicious programs, remove them, and/or recover lost files/data. They are generally all grouped together as malware, ransomware, and viruses usually end up on a user's computer in extremely similar fashions.
 
 * Background
+> * Post-1987, anti-virus software evolved as viruses did. Viruses started being used in emails, or macros in word process applications. They were able to embed executable objects in non-executable file formats. Anti-virus softwares evolved to squash the new vulnerabilities. As of 2013 and onward, the anti-virus industry has focused more on detecting and stopping zero-day attacks. 
 * History
+> * Some of the first anti-virus products were released in 1987. One of them was for the Atari ST platform. There was another called Ultimate Virus Killer. John McAfee founded the McAfee company in 1987 and in the same year, released the first version of VirusScan. 
+* Example
+> * Bitdefender is an antivirus software, with a big emphasis on ransomware. Their ransomware defense is able to monitor emails, block network threats, and (according to them) even get your files back after being affected by ransomware. It is one of many in the sea of options available for antiviruses, but it seems to have the most robust ransomware detection, as it offers one of the widest range of tools regarding ransomware detection and prevention.
 * Sources
+  * [Bitdefender Example](https://www.bitdefender.com/company/)
+  * [Background/History](https://en.wikipedia.org/wiki/Antivirus_software)
 ### People detecting suspicious links/attachments/emails
 * Description
+> * Unlike programs detecting things, people must also be wary and alert of any possible phishing emails, scams, etc. that could lead to their computer getting infected by a malicious software. Many ransomware attacks and computer infections happen because of human error, i.e., the user clicked on something they shouldn't have and it downloaded a malicious software.
 * Background
+> * As viruses evolved to be included largely in phishing emails and scam emails, people have learned little by little, overtime, to be aware of the dangers of viruses hidden in what would seem like acceptable emails/files. More and more have pushed to educate people on this awareness. 
 * History
+> * This topic has existed ever since viruses have existed, as early as 1971 (the first known computer virus called the Creeper Virus). It's a simple matter of people being aware of the danger of possibly having malicious files on their system. The earliest viruses had not yet been created to spread via things like phishing emails and online scams, however. 
 * Sources
+  * [Anti-Virus Software](https://en.wikipedia.org/wiki/Antivirus_software#1980%E2%80%931990_period_(early_days)).
 ### Data/system/file recovery using backups
 * Description
 * Background
@@ -37,5 +49,5 @@ Include sourcing
 * History
 * Sources
 ## Current State of Ransomware Defense
-`What is the current state of the topic (ransomware defense (may or may not be specifically about small businesses)`
+`What is the current state of the topic (ransomware defense (may or may not be specifically about small businesses))`
 * Sources
