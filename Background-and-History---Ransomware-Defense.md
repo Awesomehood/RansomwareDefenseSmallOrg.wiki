@@ -49,5 +49,6 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * History
 * Sources
 ## Current State of Ransomware Defense
-`What is the current state of the topic (ransomware defense (may or may not be specifically about small businesses))`
+Ransomware currently is the biggest threat it's ever been. Global costs of Ransomware attacks are estimated to be as high as $20 billion USD by the end of the 2021. As such, Ransomware defense has had to become a relevant thought for organizations of all sizes. The FBI currently recommends against businesses paying Ransoms to their attackers, meaning that defense and mitigation is the viable way to address ransomware currently. Consistent backups and incident response planning are becoming more common for organizations to have an understanding of.  
 * Sources
+  * [Ransomware Costs](https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-20-billion-usd-by-2021/)
