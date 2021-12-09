@@ -10,6 +10,9 @@ Include sourcing
 `What existing technology does your project rely on and who is currently doing similar work?`
 ### Programs detecting suspicious links/attachments/emails
 * Description
+
+> * Bitdefender is an antivirus software, with a big emphasis on ransomware. Their ransomware defense is able to monitor emails, block network threats, and (according to them) even get your files back after being affected by ransomware. It is one of many in the sea of options available for antiviruses, but it seems to have the most robust ransomware detection, as it offers one of the widest range of tools regarding ransomware detection and prevention.
+
 * Background
 * History
 * Sources
