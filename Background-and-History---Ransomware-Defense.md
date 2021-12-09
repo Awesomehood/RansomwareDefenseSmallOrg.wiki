@@ -43,7 +43,7 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * Background
 * History
 * Sources
-> * [Fabian Wosar](https://www.bbc.co.uk/news/resources/idt-sh/hated_and_hunted_the_computer_virus_malware_ransomware_cracker)
+> * [NoMoreRansom](https://www.nomoreransom.org/en/decryption-tools.html)
 ### The first major ransomware cases
 * Description
 >  * Ransomware started off slowly after it's first inception, and then became much more popular in the late 2000's and 2010's when bitcoin was conceived and gained popularity. Around 2015, criminals using Ransomware are noticed to have begun targeting Small/Medium businesses instead of consumers. 
