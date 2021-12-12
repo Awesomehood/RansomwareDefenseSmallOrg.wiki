@@ -34,6 +34,11 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * Sources
   * [Anti-Virus Software](https://en.wikipedia.org/wiki/Antivirus_software#1980%E2%80%931990_period_(early_days)).
 ### Data/system/file recovery using backups
+
+* Why backups are important
+
+One of the main aspects of Ransomware mitigation is utilizing backups correctly. If you are hit by a ransomware attack, backups can be necessary to avoid long term downtimes should decryption strategy fail. 
+
 * Backup rules
 
 Common backup policy involves having multiple copies of data, as well as having your data held in multiple locations. A common rule is the 3-2-1 rule for backups. Having 3 copies of your data, 2 media types of your backup, and 1 backup stored in an offline location. 
