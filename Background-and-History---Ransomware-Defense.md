@@ -34,10 +34,29 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * Sources
   * [Anti-Virus Software](https://en.wikipedia.org/wiki/Antivirus_software#1980%E2%80%931990_period_(early_days)).
 ### Data/system/file recovery using backups
-* Description
-* Background
-* History
-* Sources
+* Backup rules
+
+Common backup policy involves having multiple copies of data, as well as having your data held in multiple locations. A common rule is the 3-2-1 rule for backups. Having 3 copies of your data, 2 media types of your backup, and 1 backup stored in an offline location. 
+
+* Backup types
+
+* Full-Backup
+
+> * Every single file and folder is backed up.
+
+* Incremental Backup
+
+> * Only stores changes made since the previous backup 
+
+* Differential backup 
+
+> * Similar to incremental backup, 
+
+* Mirror Backup
+
+> * Backups are mirrored to the actual data, so whenever a file is deleted or removed it changed on the backup. 
+
+
 ### Decryption programs
 * Description 
 > * Decryption programs have existed as early as encryption itself. One of the possible uses for decryption programs is to counter ransomware after getting hit by a ransomware attack. Most, if not all ransomware, focuses on encrypting important documents. It is possible to counter some ransomware by side-stepping the indicator of compromise and decrypting your files yourself.
