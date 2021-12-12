@@ -40,10 +40,14 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * Sources
 ### Decryption programs
 * Description 
-* Background
-* History
+> * Decryption programs have existed as early as encryption itself. One of the possible uses for decryption programs is to counter ransomware after getting hit by a ransomware attack. Most, if not all ransomware, focuses on encrypting important documents. It is possible to counter some ransomware by side-stepping the indicator of compromise and decrypting your files yourself.
+* Background & History
+> * Encryption has technically existed ever since Ancient Egypt and advanced as society advanced. Where encryption exists, decryption does as well. Some of the more notable steps encryption has taken has been during the two world wars where technology advanced. Machines like the German Enigma machine were big leaps in cryptography. 
+* Example
+> * NoMoreRansom is a website containing a list of decryption tools. This list alone is a good example of how far cryptography has come and how many different types there are.
 * Sources
 > * [NoMoreRansom](https://www.nomoreransom.org/en/decryption-tools.html)
+> * [Encryption](https://en.wikipedia.org/wiki/Encryption#History)
 ### The first major ransomware cases
 * Description
 >  * Ransomware started off slowly after it's first inception, and then became much more popular in the late 2000's and 2010's when bitcoin was conceived and gained popularity. Around 2015, criminals using Ransomware are noticed to have begun targeting Small/Medium businesses instead of consumers. 
