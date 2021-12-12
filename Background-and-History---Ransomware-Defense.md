@@ -46,8 +46,8 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 * Example
 > * NoMoreRansom is a website containing a list of decryption tools. This list alone is a good example of how far cryptography has come and how many different types there are.
 * Sources
-> * [NoMoreRansom](https://www.nomoreransom.org/en/decryption-tools.html)
-> * [Encryption](https://en.wikipedia.org/wiki/Encryption#History)
+  * [NoMoreRansom](https://www.nomoreransom.org/en/decryption-tools.html)
+  * [Encryption](https://en.wikipedia.org/wiki/Encryption#History)
 ### The first major ransomware cases
 * Description
 >  * Ransomware started off slowly after it's first inception, and then became much more popular in the late 2000's and 2010's when bitcoin was conceived and gained popularity. Around 2015, criminals using Ransomware are noticed to have begun targeting Small/Medium businesses instead of consumers. 
@@ -58,4 +58,4 @@ One example of a company doing similar work is Dell Technologies. They offer a C
 ## Current State of Ransomware Defense
 > Ransomware currently is the biggest threat it's ever been. Global costs of Ransomware attacks are estimated to be as high as $20 billion USD by the end of the 2021. As such, Ransomware defense has had to become a relevant thought for organizations of all sizes. The FBI currently recommends against businesses paying Ransoms to their attackers, meaning that defense and mitigation is the viable way to address ransomware currently. Consistent backups and incident response planning are becoming more common for organizations to have an understanding of. 
 * Sources
->  * [Ransomware Costs](https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-20-billion-usd-by-2021/)
+  * [Ransomware Costs](https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-20-billion-usd-by-2021/)
