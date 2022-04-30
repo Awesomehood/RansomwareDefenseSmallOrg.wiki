@@ -71,6 +71,10 @@ We worked on revising our design paper for Betsy, fleshing it out with some more
 ## Sunday, April 24th
 * Tested Wannacry on a VM
 
+## Wednesday, April 27th
+* Recorded all audio for System Administrator Video
+* Polished the script for the System Administrator Video
+
 ## Thursday, April 28th
 * Polishing up the presentation slides for Monday
 * Polishing up the video presentation slides
