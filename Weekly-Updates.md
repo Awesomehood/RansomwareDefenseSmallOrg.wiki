@@ -82,3 +82,6 @@ We worked on revising our design paper for Betsy, fleshing it out with some more
 
 ## Saturday, April 30th
 * Working on Github
+* Polished all documents
+
+## Sunday, May 1st
