@@ -85,3 +85,7 @@ We worked on revising our design paper for Betsy, fleshing it out with some more
 * Polished all documents
 
 ## Sunday, May 1st
+* Working on Githubs
+* Polishing All Documents
+* Tweaking as Needed
+* Adding Closed Captions
