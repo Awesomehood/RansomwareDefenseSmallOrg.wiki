@@ -1,7 +1,7 @@
 # Welcome to the GitHub Wiki for our Capstone project!
 ## Ransomware Defense for Small Organizations 
 This project is done by a team of 4 people: [William Atwood](https://github.com/Awesomehood), [Suzannah (Tao) Zimmerman](https://github.com/BitterCandies), [Colton Hulce](https://github.com/ColtonHulce), and [Louis Najdek](https://github.com/LouisNajdek) 
-
+We are creating videos and papers for the Leahy Center to use as training for clients. We are teaching clients about Ransomware and how to best protect themselves and respond to an incident should one occur. We are focused on small organizations, with the idea that it may be used with organizations that may not have a dedicated IT team, so we can offer them resources and information to best protect themselves and their organization. Below you will find links to our main deliverables, as well as some information about the project and what we did.
  
 * [Topic Info](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki/Topic-Info)
 * [Weekly Updates](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki/Weekly-Updates)
